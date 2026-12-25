@@ -4,6 +4,7 @@
 
 ## No public work. All my code prints money.
 
+[Prosby](https://prosby.ai) · Founder & CEO. The AI agent for your job search\
 Meuze & Persona · CTO\
 Built and sold ResuMax ($60,913.57)\
 500K+ followers (YT, IG, TT)
